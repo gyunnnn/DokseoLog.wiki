@@ -1,6 +1,6 @@
 # Commit Convention
 
-[emoji] [type]: [#issue number] - [message]
+[Emoji] [Type]: [#issue number] - [message]
 
 ## emoji
 - https://gitmoji.dev 참고
