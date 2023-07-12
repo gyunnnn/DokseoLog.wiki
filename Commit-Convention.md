@@ -2,7 +2,7 @@
 
 [Emoji] [Type]: [#issue number] - [message]
 
-## emoji
+## Emoji
 - https://gitmoji.dev 참고
 
 ## Type
