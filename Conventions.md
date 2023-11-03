@@ -21,3 +21,4 @@
 - Git Flow 사용 [(참고)](https://danielkummer.github.io/git-flow-cheatsheet/index.ko_KR.html)
 - master(main)/develop/feature/release/hotfix
 - [master(main)/develop/feature/release/hotfix]/세부기능명세-[#issue number]
+- 세부기능명세에 띄어쓰기가 필요한 경우 _ 로 작성
