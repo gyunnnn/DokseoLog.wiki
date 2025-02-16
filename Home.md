@@ -1,4 +1,4 @@
-# Bookie의 wiki 📖
+# Wiki 📖
 
 - [컨벤션](https://github.com/jekyun-park/Bookie/wiki/Conventions) 
 
